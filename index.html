@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What This Gives & What It Takes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="moon">☾</div>
+
+    <h1>What This Gives &amp; What It Takes</h1>
+    <p class="subtitle">
+      Choose the pattern you notice. Then explore what it gives you in the moment and what it may take over time.
+    </p>
+
+    <section class="tool-section">
+      <h2>Name the pattern</h2>
+      <div class="button-grid pattern-grid">
+        <button class="choice-btn pattern-btn" data-pattern="shut_down">I shut down</button>
+        <button class="choice-btn pattern-btn" data-pattern="overthink">I overthink</button>
+        <button class="choice-btn pattern-btn" data-pattern="people_please">I people please</button>
+        <button class="choice-btn pattern-btn" data-pattern="avoid">I avoid responding</button>
+        <button class="choice-btn pattern-btn" data-pattern="control">I try to control everything</button>
+        <button class="choice-btn pattern-btn" data-pattern="withdraw">I withdraw</button>
+        <button class="choice-btn pattern-btn" data-pattern="overexplain">I over explain</button>
+        <button class="choice-btn pattern-btn" data-pattern="procrastinate">I procrastinate</button>
+      </div>
+    </section>
+
+    <section class="tool-section">
+      <h2>What this gives me</h2>
+      <p class="section-copy">Choose all that feel true.</p>
+      <div class="button-grid">
+        <button class="choice-btn multi-btn gives-btn" data-group="gives" data-value="relief">Relief</button>
+        <button class="choice-btn multi-btn gives-btn" data-group="gives" data-value="control">Control</button>
+        <button class="choice-btn multi-btn gives-btn" data-group="gives" data-value="safety">Safety</button>
+        <button class="choice-btn multi-btn gives-btn" data-group="gives" data-value="distance">Distance</button>
+        <button class="choice-btn multi-btn gives-btn" data-group="gives" data-value="certainty">Certainty</button>
+        <button class="choice-btn multi-btn gives-btn" data-group="gives" data-value="protection">Emotional protection</button>
+        <button class="choice-btn multi-btn gives-btn" data-group="gives" data-value="avoidance">Avoiding discomfort</button>
+        <button class="choice-btn multi-btn gives-btn" data-group="gives" data-value="space">Space</button>
+      </div>
+    </section>
+
+    <section class="tool-section">
+      <h2>What this takes from me</h2>
+      <p class="section-copy">Choose all that feel true.</p>
+      <div class="button-grid">
+        <button class="choice-btn multi-btn takes-btn" data-group="takes" data-value="connection">Connection</button>
+        <button class="choice-btn multi-btn takes-btn" data-group="takes" data-value="growth">Growth</button>
+        <button class="choice-btn multi-btn takes-btn" data-group="takes" data-value="honesty">Honesty</button>
+        <button class="choice-btn multi-btn takes-btn" data-group="takes" data-value="confidence">Confidence</button>
+        <button class="choice-btn multi-btn takes-btn" data-group="takes" data-value="opportunities">Opportunities</button>
+        <button class="choice-btn multi-btn takes-btn" data-group="takes" data-value="understood">Being understood</button>
+        <button class="choice-btn multi-btn takes-btn" data-group="takes" data-value="closeness">Emotional closeness</button>
+        <button class="choice-btn multi-btn takes-btn" data-group="takes" data-value="self_trust">Self trust</button>
+      </div>
+    </section>
+
+    <section class="result-card hidden" id="resultCard">
+      <div class="result-block">
+        <h3>Pattern</h3>
+        <p id="patternText"></p>
+      </div>
+
+      <div class="result-block">
+        <h3>What this gives</h3>
+        <ul id="givesList"></ul>
+      </div>
+
+      <div class="result-block">
+        <h3>What this takes</h3>
+        <ul id="takesList"></ul>
+      </div>
+
+      <div class="summary-block">
+        <h3>Summary</h3>
+        <p id="summaryText"></p>
+      </div>
+
+      <div class="closing-line" id="closingLine">
+        This pattern makes sense. And it also has a cost.
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
